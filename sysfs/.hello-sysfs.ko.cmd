@@ -1,0 +1,1 @@
+cmd_/home/zxy/workspace/learnModuleprogram/sysfs/hello-sysfs.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /home/zxy/workspace/learnModuleprogram/sysfs/hello-sysfs.ko /home/zxy/workspace/learnModuleprogram/sysfs/hello-sysfs.o /home/zxy/workspace/learnModuleprogram/sysfs/hello-sysfs.mod.o

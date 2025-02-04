@@ -1,0 +1,1 @@
+cmd_/home/zxy/workspace/learnModuleprogram/print_string/print_string.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /home/zxy/workspace/learnModuleprogram/print_string/print_string.ko /home/zxy/workspace/learnModuleprogram/print_string/print_string.o /home/zxy/workspace/learnModuleprogram/print_string/print_string.mod.o

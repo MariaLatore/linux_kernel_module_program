@@ -1,0 +1,1 @@
+cmd_/home/zxy/workspace/learnModuleprogram/talkingToDevFile/chardev.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /home/zxy/workspace/learnModuleprogram/talkingToDevFile/chardev.ko /home/zxy/workspace/learnModuleprogram/talkingToDevFile/chardev.o /home/zxy/workspace/learnModuleprogram/talkingToDevFile/chardev.mod.o

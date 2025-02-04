@@ -1,0 +1,1 @@
+cmd_/home/zxy/workspace/learnModuleprogram/procfs4/procfs4.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /home/zxy/workspace/learnModuleprogram/procfs4/procfs4.ko /home/zxy/workspace/learnModuleprogram/procfs4/procfs4.o /home/zxy/workspace/learnModuleprogram/procfs4/procfs4.mod.o

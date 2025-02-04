@@ -1,0 +1,1 @@
+cmd_/home/zxy/workspace/learnModuleprogram/hello1/hello-1.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /home/zxy/workspace/learnModuleprogram/hello1/hello-1.ko /home/zxy/workspace/learnModuleprogram/hello1/hello-1.o /home/zxy/workspace/learnModuleprogram/hello1/hello-1.mod.o

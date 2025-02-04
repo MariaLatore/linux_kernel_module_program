@@ -1,0 +1,4 @@
+the command is in cmd.sh
+Note that when we call 'echo "hi" > char_dev',
+actually we write {'h','i', '\n'} to the file char_dev.
+This can be verified by log in demsg.

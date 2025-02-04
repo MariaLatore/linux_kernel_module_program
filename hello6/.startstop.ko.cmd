@@ -1,0 +1,1 @@
+cmd_/home/zxy/workspace/learnModuleprogram/hello6/startstop.ko := ld -r -m elf_x86_64 -T ./scripts/module-common.lds --build-id  -o /home/zxy/workspace/learnModuleprogram/hello6/startstop.ko /home/zxy/workspace/learnModuleprogram/hello6/startstop.o /home/zxy/workspace/learnModuleprogram/hello6/startstop.mod.o

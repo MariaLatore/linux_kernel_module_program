@@ -1,0 +1,1 @@
+cmd_/home/zxy/workspace/learnModuleprogram/hello6/startstop.o := ld -m elf_x86_64   -r -o /home/zxy/workspace/learnModuleprogram/hello6/startstop.o /home/zxy/workspace/learnModuleprogram/hello6/start.o /home/zxy/workspace/learnModuleprogram/hello6/stop.o ; scripts/mod/modpost /home/zxy/workspace/learnModuleprogram/hello6/startstop.o
